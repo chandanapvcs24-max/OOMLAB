@@ -5,8 +5,8 @@ Department of Computer Science and Engineering
 
 | | |
 |---|---|
-| **Name** | Anish Balabattuni |
-| **USN** | 1WN24CS039 |
+| **Name** | CHANDANA P V |
+| **USN** | 1WN24CS068 |
 | **Section** | 5R |
 | **Semester** | 5th Semester (September 2026 – January 2027) |
 | **Course** | Object-Oriented Modeling Laboratory |
